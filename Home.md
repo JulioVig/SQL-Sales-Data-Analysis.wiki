@@ -97,4 +97,10 @@ All tables contained no NULL values.
 ### Standardizing Column Names
 ![sql2](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/682bbf42-bc53-47cd-a0a8-011e760dd47b)
 
+`ALTER TABLE reseller RENAME COLUMN `Business Type` TO BusinessType;`
+
+`ALTER TABLE reseller RENAME COLUMN `State-Province` TO StateProvince;`
+
+`ALTER TABLE reseller RENAME COLUMN `Country-Region` TO CountryRegion;`
+
 Querying with column names that contain spaces can lead to errors and is more inefficient having to use `` backticks. For this reason, I standardized column names to camalCase.
