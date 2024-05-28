@@ -18,8 +18,7 @@ This analysis aims to explore AdventureWork's business performance over 4 years.
 
 Upon trying to do calculations with the sales numbers I kept getting zero as my result. Discovering the data type as text I converted the column into decimals.
 #### Step 1
-`CREATE temporary Table Product_Sales SELECT `Sales`, 
-       CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) AS ProductSale, ProductKey
-
-FROM sales
-WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0;`
+`**CREATE** temporary Table Product_Sales SELECT `Sales`, 
+CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) AS ProductSale, ProductKey
+**FROM** sales
+**WHERE** CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0;`
