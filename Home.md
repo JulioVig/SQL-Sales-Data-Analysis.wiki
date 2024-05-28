@@ -20,5 +20,6 @@ Upon trying to do calculations with the sales numbers I kept getting zero as my 
 #### Step 1
 `CREATE temporary Table Product_Sales SELECT `Sales`, 
        CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) AS ProductSale, ProductKey
+
 FROM sales
 WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0;`
