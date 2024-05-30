@@ -104,3 +104,5 @@ All tables contained no NULL values.
 `ALTER TABLE reseller RENAME COLUMN `Country-Region` TO CountryRegion;`
 
 Querying with column names that contain spaces can lead to errors and is more inefficient having to use `` backticks. For this reason, I standardized column names to camalCase.
+
+## A
