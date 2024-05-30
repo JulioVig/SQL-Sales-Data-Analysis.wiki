@@ -105,4 +105,15 @@ All tables contained no NULL values.
 
 Querying with column names that contain spaces can lead to errors and is more inefficient having to use `` backticks. For this reason, I standardized column names to camalCase.
 
-## A
+## Analysis
+
+344	Mountain-100 Silver, 38	93839.54	Bikes
+358	Mountain-200 Black, 38	93438.96	Bikes
+351	Mountain-100 Black, 48	93149.54	Bikes
+369	Road-250 Red, 48	79164.54	Bikes
+319	Road-450 Red, 52	62984.88	Bikes
+373	Road-250 Black, 44	54975.48	Bikes
+312	Road-150 Red, 48	47233.12	Bikes
+573	Touring-1000 Blue, 46	42913.20	Bikes
+353	Mountain-200 Silver, 38	41759.70	Bikes
+378	Road-250 Black, 52	41048.28	Bikes
