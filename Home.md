@@ -125,3 +125,7 @@ Top 10 Products for Revenue
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/1693d9b4-9e43-4aed-b147-fa837ee17733)
 
+Top 10 Products in terms of profit
+
+![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/28456ef8-f4aa-4ebb-98a6-185f3d0ce088)
+
