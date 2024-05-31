@@ -127,5 +127,30 @@ Top 10 Products for Revenue
 
 Top 10 Products in terms of profit
 
+`WITH profit AS` 
+
+`(SELECT `Cost`, CAST(REPLACE(REPLACE(IFNULL(`Cost`,0),',',''),'$','') AS DECIMAL(10,2)) AS Pcost, ProductSale, ProductKey`
+
+`FROM sales`
+
+`WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0)`
+
+`SELECT (SUM(Pcost) - SUM(ProductSale)) AS Profit, profit.ProductKey, `
+
+`product.Product, product.Category`
+
+`FROM profit`
+
+`JOIN product`
+
+`ON profit.ProductKey = product.ProductKey`
+
+`GROUP BY 2`
+
+`ORDER BY 1 DESC`
+
+`LIMIT 10;`
+
+
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/28456ef8-f4aa-4ebb-98a6-185f3d0ce088)
 
