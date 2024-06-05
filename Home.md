@@ -107,7 +107,7 @@ Querying with column names that contain spaces can lead to errors and is more in
 
 ## Analysis
 
-Top 10 Products for Revenue
+**Top 10 Products for Revenue**
 
 `SELECT product.ProductKey, product.Product, Sum(ProductSale) AS Total_Sales, product.Category`
 
@@ -125,7 +125,7 @@ Top 10 Products for Revenue
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/1693d9b4-9e43-4aed-b147-fa837ee17733)
 
-Top 10 Products in terms of profit
+**Top 10 Products in terms of profit**
 
 `WITH profit AS` 
 
@@ -154,3 +154,32 @@ Top 10 Products in terms of profit
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/28456ef8-f4aa-4ebb-98a6-185f3d0ce088)
 
+Not only are bikes bringing in the most revenue but they also prove to be the most profitable items in the catalog.
+
+**Distributors ranked by revenue**
+
+`WITH revenue AS (SELECT ResellerKey, SUM(ProductSale) AS total_revenue`
+
+`FROM adveture_works.sales`
+
+`GROUP BY 1`
+
+`ORDER BY 2 DESC`
+
+`LIMIT 10)`
+
+`SELECT revenue.ResellerKey, revenue.total_revenue, reseller.BusinessType`
+
+`FROM revenue`
+
+`JOIN reseller`
+
+`ON revenue.ResellerKey = reseller.ResellerKey;`
+
+![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/b1c4018c-b28b-4f5e-a917-0982293e0da7)
+
+**Distributor type ranked by revenue**
+
+
+
+![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/05fd38e1-12e1-434d-889e-72c97e02d3ad)
