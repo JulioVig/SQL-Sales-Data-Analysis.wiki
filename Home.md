@@ -230,3 +230,38 @@ Not only are bikes bringing in the most revenue but they also prove to be the mo
 `ORDER BY 1 DESC;`
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/05fd38e1-12e1-434d-889e-72c97e02d3ad)
+
+
+WITH DistRank AS( SELECT * FROM (WITH DistProfit AS
+
+(SELECT Cost, CAST(REPLACE(REPLACE(IFNULL(Cost,0),',',''),'$','') AS DECIMAL(10,2)) AS Pcost, ProductSale, ResellerKey
+
+FROM sales
+
+WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0)
+
+SELECT (SUM(Pcost) - SUM(ProductSale)) AS Profit, Distprofit.ResellerKey,
+
+reseller.BusinessType
+
+FROM DistProfit
+
+JOIN reseller
+
+ON DistProfit.ResellerKey = reseller.ResellerKey
+
+GROUP BY 2
+
+ORDER BY 1 DESC
+
+LIMIT 50) DistRank )
+
+SELECT BusinessType, SUM(Profit) AS profit
+
+FROM ex
+
+GROUP BY 1
+
+ORDER BY 2 DESC;
+
+![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/fcb555fe-0413-4a57-b5c7-7cd48a804f00)
