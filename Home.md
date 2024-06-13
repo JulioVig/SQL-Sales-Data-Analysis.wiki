@@ -231,6 +231,7 @@ Not only are bikes bringing in the most revenue but they also prove to be the mo
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/05fd38e1-12e1-434d-889e-72c97e02d3ad)
 
+**Distributor Type Ranked by Revenue**
 
 WITH DistRank AS( SELECT * FROM (WITH DistProfit AS
 
@@ -265,3 +266,23 @@ GROUP BY 1
 ORDER BY 2 DESC;
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/fcb555fe-0413-4a57-b5c7-7cd48a804f00)
+
+Total Revenue generated at North American locations
+
+`WITH regional_sales AS (SELECT ProductSale, sales.ResellerKey, reseller.StateProvince, CountryRegion`
+
+`FROM adveture_works.reseller`
+
+`JOIN sales`
+
+`ON reseller.ResellerKey = sales.ResellerKey)`
+
+`SELECT SUM(ProductSale) AS Total_Revenue, StateProvince, CountryRegion`
+
+`FROM regional_sales`
+
+`GROUP BY 2, 3`
+
+`ORDER BY 1 DESC;`
+
+![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/22f18bbe-2b01-462d-8b44-e744bdc09768)
