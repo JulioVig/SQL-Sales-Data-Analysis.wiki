@@ -233,41 +233,41 @@ Not only are bikes bringing in the most revenue but they also prove to be the mo
 
 **Distributor Type Ranked by Revenue**
 
-WITH DistRank AS( SELECT * FROM (WITH DistProfit AS
+`WITH DistRank AS( SELECT * FROM (WITH DistProfit AS`
 
-(SELECT Cost, CAST(REPLACE(REPLACE(IFNULL(Cost,0),',',''),'$','') AS DECIMAL(10,2)) AS Pcost, ProductSale, ResellerKey
+`(SELECT Cost, CAST(REPLACE(REPLACE(IFNULL(Cost,0),',',''),'$','') AS DECIMAL(10,2)) AS Pcost, ProductSale, ResellerKey`
 
-FROM sales
+`FROM sales`
 
-WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0)
+`WHERE CAST(REPLACE(REPLACE(IFNULL(`Sales`,0),',',''),'$','') AS DECIMAL(10,2)) > 0)`
 
-SELECT (SUM(Pcost) - SUM(ProductSale)) AS Profit, Distprofit.ResellerKey,
+`SELECT (SUM(Pcost) - SUM(ProductSale)) AS Profit, Distprofit.ResellerKey,`
 
-reseller.BusinessType
+`reseller.BusinessType`
 
-FROM DistProfit
+`FROM DistProfit`
 
-JOIN reseller
+`JOIN reseller`
 
-ON DistProfit.ResellerKey = reseller.ResellerKey
+`ON DistProfit.ResellerKey = reseller.ResellerKey`
 
-GROUP BY 2
+`GROUP BY 2`
 
-ORDER BY 1 DESC
+`ORDER BY 1 DESC`
 
-LIMIT 50) DistRank )
+`LIMIT 50) DistRank )`
 
-SELECT BusinessType, SUM(Profit) AS profit
+`SELECT BusinessType, SUM(Profit) AS profit`
 
-FROM ex
+`FROM DistRank`
 
-GROUP BY 1
+`GROUP BY 1`
 
-ORDER BY 2 DESC;
+`ORDER BY 2 DESC;`
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/fcb555fe-0413-4a57-b5c7-7cd48a804f00)
 
-Total Revenue generated at North American locations
+**Total Revenue generated at North American locations**
 
 `WITH regional_sales AS (SELECT ProductSale, sales.ResellerKey, reseller.StateProvince, CountryRegion`
 
