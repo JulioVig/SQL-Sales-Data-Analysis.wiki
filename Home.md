@@ -209,6 +209,24 @@ Not only are bikes bringing in the most revenue but they also prove to be the mo
 
 **Distributor type ranked by revenue**
 
+`WITH revenue AS (SELECT ResellerKey, SUM(ProductSale) AS total_revenue`
 
+`FROM adveture_works.sales`
+
+`GROUP BY 1`
+
+`ORDER BY 2 DESC)`
+
+`SELECT SUM(revenue.total_revenue) AS revenue, reseller.BusinessType`
+
+`FROM revenue`
+
+`JOIN reseller`
+
+`ON revenue.ResellerKey = reseller.ResellerKey`
+
+`GROUP BY 2`
+
+`ORDER BY 1 DESC;`
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/05fd38e1-12e1-434d-889e-72c97e02d3ad)
