@@ -1,8 +1,7 @@
 # Sales Data Analysis
 ***
 # Project Goal
-Stakeholders plan to increase revenue through expansion. After further inquiry, a more concrete goal was derived. Manufacturer Reps team has 
-
+Stakeholders plan to increase revenue through expansion. The Manufacturer Reps team has discussed plans to introduce new territories and work with distributors from those locations to reach new markets.
 
 ## Data Processing
 ### Data type conversion
