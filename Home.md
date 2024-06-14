@@ -1,8 +1,7 @@
 # Sales Data Analysis
-
 ***
-## About
-This analysis aims to explore AdventureWork's business performance over 4 years.
+# Project Goal
+Stakeholders plan to increase revenue through expansion. After further inquiry, a more concrete goal was derived. Manufacturer Reps team has 
 
 
 ## Data Processing
