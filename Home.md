@@ -115,7 +115,7 @@ Querying with column names that contain spaces can lead to errors and is more in
 
 `ON product.ProductKey = sales.ProductKey`
 
-`GROUP BY 1 , 2, 4`
+`GROUP BY 1
 
 `ORDER BY 3 DESC`
 
@@ -151,6 +151,22 @@ Querying with column names that contain spaces can lead to errors and is more in
 
 
 ![image](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/28456ef8-f4aa-4ebb-98a6-185f3d0ce088)
+
+**Revenue per Product Category**
+
+`SELECT ROUND(SUM(ProductSale),0) AS Revenue, product.Category`
+
+`FROM adveture_works.salesv2`
+
+`JOIN product`
+
+`ON salesv2.ProductKey = product.ProductKey`
+
+`GROUP BY Category`
+
+`ORDER BY 1 DESC;`
+
+![image](https://github.com/user-attachments/assets/bee2ad05-91a5-474e-ba97-a4e1337c1fef)
 
 Not only are bikes bringing in the most revenue but they also prove to be the most profitable items in the catalog.
 
