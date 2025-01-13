@@ -3,6 +3,9 @@
 # Project Goal
 Stakeholders plan to increase revenue through expansion. The Manufacturer Reps team has discussed plans to introduce new territories and work with distributors from those locations to reach new markets.
 
+# Presentation
+
+***
 ## Data Processing
 ### Data type conversion
 ![Sql](https://github.com/JulioVig/SQL-Sales-Data-Analysis/assets/166774192/ff3b2385-1e65-4510-9db9-c5143bfca38f)
