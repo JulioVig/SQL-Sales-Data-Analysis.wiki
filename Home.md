@@ -4,7 +4,7 @@
 Stakeholders plan to increase revenue through expansion. The Manufacturer Reps team has discussed plans to introduce new territories and work with distributors from those locations to reach new markets.
 
 # Presentation
-![Slide1](https://github.com/user-attachments/assets/1d6b41bd-1028-4eb0-8fd0-a3732392fab3)
+![Slide1](https://github.com/user-attachments/assets/70cb57d5-36ad-4a36-8046-fbdf63b21f43)
 ![Slide2](https://github.com/user-attachments/assets/45993d33-2795-4606-a420-b90e6cd1b6cb)
 ![Slide3](https://github.com/user-attachments/assets/d1c24a8f-13cb-4b7e-9670-43f2595ff1ce)
 ![Slide4](https://github.com/user-attachments/assets/9ebbd9e4-6eb8-4b03-825c-249c6250f74d)
