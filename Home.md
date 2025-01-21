@@ -8,10 +8,20 @@ Stakeholders plan to increase revenue through expansion. The Manufacturer Reps t
 ![Slide2](https://github.com/user-attachments/assets/45993d33-2795-4606-a420-b90e6cd1b6cb)
 ![Slide3](https://github.com/user-attachments/assets/d1c24a8f-13cb-4b7e-9670-43f2595ff1ce)
 ![Slide4](https://github.com/user-attachments/assets/9ebbd9e4-6eb8-4b03-825c-249c6250f74d)
+**Research objective, identify product, distributor, and location trends from historical company data contributing to the company expansion project.**
+
 ![Slide5](https://github.com/user-attachments/assets/e0260402-4de6-42b7-b374-dddfb71d44b7)
-![Slide6](https://github.com/user-attachments/assets/c7837dc6-baeb-474a-b794-926c5dfa58a5)
+![Slide6](https://github.com/user-attachments/assets/c8197765-016d-46a2-b916-ea7951f4b943)
+**A product sale history data set spanning the four previous years was analyzed. The data contained records of each sale including location, distributor type, product type, and transaction date. We began by making a pie chart of the company's total revenue, each slice representing the contribution a product has made towards the gross amount.**
+
+**Our next step was to dig deeper and compare our bike sales by subcategory.**
+
 ![Slide7](https://github.com/user-attachments/assets/d64ab012-70ce-477f-a0ed-da3095a63850)
+**Road bikes have contributed the most revenue and touring bikes come in last.**
+
 ![Slide8](https://github.com/user-attachments/assets/99c336d8-2aff-42ce-9516-2c2a0ed09d7d)
+**However, 
+
 ![Slide9](https://github.com/user-attachments/assets/bd9a5041-5960-4b8e-aebe-df5babb030b8)
 ![Slide10](https://github.com/user-attachments/assets/7446921c-522b-420a-b278-1e5de4da8699)
 ![Slide11](https://github.com/user-attachments/assets/6037dca8-3a62-4bc9-8781-ae85d745cce0)
